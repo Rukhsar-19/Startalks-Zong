@@ -1,0 +1,53 @@
+.header {
+  padding: 20px 0;
+  background: #ffffff;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+  width: 100%;
+}
+
+.header .starlogoimg {
+  width: 11vw;
+}
+
+.header .round-searchbar {
+  position: relative;
+}
+
+.header .round-searchbar .search-input {
+  border: 1px solid rgb(231, 238, 246);
+  background: #f1f1f2;
+  border-radius: 46px;
+  padding: 19px 72px 21px 36px;
+  width: 100%;
+  font-size: 14px;
+  color: #a9a9a9;
+}
+.search-input::placeholder {
+  font-size: 15px;
+  color: #a9a9a9;
+  font-weight: 400;
+}
+
+.header .round-searchbar .search-icon {
+  position: absolute;
+  right: 22px;
+  top: 12px;
+  font-size: 25px;
+  color: #a9a9a9;
+}
+.header .round-searchbar .search-line {
+  width: 2px;
+  height: 30px;
+  color: #302e2e;
+  background: #a9a9a9;
+  position: absolute;
+  right: 64px;
+  top: 16px;
+  font-size: 23px;
+}
+
+.header .header-pics {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+}

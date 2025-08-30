@@ -1,0 +1,80 @@
+.categories {
+  padding: 48px 0;
+}
+.nav-tabs .nav-link.active {
+  border-bottom: 2px solid #232425;
+  margin-bottom: -1px;
+  font-size: 1.2vw;
+  font-weight: 600;
+}
+.nav-tabs .nav-link {
+  border: none;
+  color: #50555c;
+  font-size: 1.2vw;
+  font-weight: 500;
+}
+.nav-link {
+  color: #50555c;
+}
+.categories .tabtop-parent .tab-head {
+  color: black;
+  font-size: 1vw;
+  font-weight: 400;
+  margin: 7px 0;
+}
+.categories .tabtop-parent .tab-headbold {
+  color: black;
+  font-size: 1vw;
+  font-weight: 500;
+}
+.categories .tabtop-parent .tab-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.categories .tabtop-parent .tab-piccontent {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.categories .tabtop-parent .tab-contentlast {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.categories .tabtop-parent .tab-pichead {
+  font-size: 0.9vw;
+}
+.categories .tabtop-parent .play-para {
+  font-size: 0.9vw;
+  color: rgb(161, 161, 161);
+}
+.categories .tabtop-parent {
+  margin-top: 23px;
+}
+.categories .user-info .user-head {
+  font-size: 1.1vw;
+  color: black;
+  font-weight: 600;
+}
+.categories .user-info .user-name {
+  font-size: 0.9vw;
+  color: rgb(91, 91, 104);
+  margin: 6px 0;
+}
+.categories .user-info .user-follow {
+  font-size: 0.9vw;
+  color: black;
+  font-weight: 600;
+  margin: 0 10px;
+}
+.categories .user-info {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  border-bottom: 1px solid rgb(236, 236, 236);
+  padding: 31px 0;
+}
+.categories .user-last {
+  border-bottom: none;
+}

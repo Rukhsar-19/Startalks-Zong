@@ -1,0 +1,171 @@
+.hero {
+  padding: 48px 0;
+}
+.hero-left {
+  border-right: 7px solid #f1f1f2;
+}
+.hero-left .hero-icons li {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 17px;
+  width: 100%;
+}
+.hero-icons {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+  padding-bottom: 10px;
+}
+.hero-icons i {
+  font-size: 24px;
+}
+.home-head {
+  font-size: 1.1vw;
+  color: #eb0d7f;
+  font-weight: 500;
+}
+.people-head {
+  color: black;
+  font-size: 1.1vw;
+  font-weight: 500;
+}
+.leftpic-head {
+  font-size: 1.1vw;
+  color: black;
+  font-weight: 600;
+}
+.leftpic-para {
+  font-size: 0.9vw;
+}
+.hero-name {
+  font-size: 1.1vw;
+  margin-bottom: 20px;
+}
+.hero-mid {
+  padding: 20px 0;
+}
+.hero-link {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+.seeallbtn {
+  text-decoration: none;
+  font-size: 1.1vw;
+  color: #8ec448;
+  width: 100%;
+}
+.discover-box {
+  margin-bottom: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  padding: 4px 12px;
+  font-size: 6px;
+  border-radius: 39px;
+  text-decoration: none;
+  color: inherit;
+}
+.discover-para {
+  font-size: 1vw;
+}
+.discover-center {
+  display: flex;
+  gap: 10px;
+}
+.mySwiper {
+  /* height: 1063px; */
+  height: 150vh;
+}
+.swiper-wrapper {
+  height: 100% !important;
+}
+
+.swiper-slide {
+  height: auto !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero .reel-slide {
+  height: 100%;
+  position: relative;
+  margin-left: 70px;
+}
+.hero .reel-slide .reel-info {
+  display: flex;
+  gap: 10px;
+}
+.hero .reel-slide .reel-info img {
+  width: 49px;
+  height: 49px;
+}
+.leftpic-para {
+  align-self: normal;
+}
+.hero .reel-slide .rightpic-head {
+  margin-bottom: 10px;
+}
+.hero .reel-slide .reel-follow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero .reel-slide .reel-pic img {
+  width: 44%;
+}
+.hero .reel-slide .icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #191717;
+  font-size: 1vw;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.hero .reel-slide .icon-btn i {
+  font-size: 2vw;
+}
+.hero .reel-slide .icon-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 10px;
+}
+.hero .reel-slide .reel-pic {
+  display: flex;
+  border-bottom: 1px solid rgb(229, 229, 229);
+  padding-bottom: 50px;
+  margin-left: 56px;
+  gap: 8px;
+  margin-top: 20px;
+}
+.hero .reel-slide .reel-txt {
+  font-size: 0.8vw;
+  font-weight: 600;
+
+  position: absolute;
+  top: 15%;
+  left: 73%;
+  width: 100%;
+}
+.second-info {
+  margin-bottom: 10px;
+}
+.getapp {
+  text-align: right;
+  position: fixed;
+  bottom: 0;
+  /* left: 34px; */
+  right: 0;
+  width: 100%;
+  z-index: 1000;
+padding-bottom: 20px;
+}

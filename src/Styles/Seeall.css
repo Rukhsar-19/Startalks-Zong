@@ -1,0 +1,47 @@
+.seeall {
+  padding: 48px 0;
+}
+
+.seeall .seeall-parent .seeall-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(62 61 61 / 60%);
+  z-index: 1;
+  border-radius: 20px;
+}
+
+.seeall .seeall-parent {
+  position: relative;
+  z-index: 10;
+}
+.seeall .seeall-parent .see-txt {
+  text-align: center;
+
+  position: absolute;
+
+  z-index: 2;
+
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.seeall .seeall-parent .see-txt img {
+  width: 70px;
+  height: 70px;
+}
+.seeall .seeall-parent .seeall-name {
+  color: rgb(242, 242, 242);
+  font-size: 1.4vw;
+  font-weight: 600;
+}
+.seeall .seeall-parent .seeall-content {
+  color: rgb(242, 242, 242);
+  font-size: 1.1vw;
+  margin-bottom: 15px;
+}
+.seeall-gap {
+  margin-top: 20px;
+}

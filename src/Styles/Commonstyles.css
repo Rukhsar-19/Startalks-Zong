@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  outline: none;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-weight: 400;
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  background-color: #ffff;
+}
+a,
+span {
+  font-weight: 400;
+  font-weight: 400;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+p,
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* main padding */
+.main-padding {
+  padding: 56px 0;
+}
+.pink-btn {
+  background: #eb0d7f;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 5px 23px;
+  font-size: 1.2vw;
+  font-weight: 500;
+  cursor: pointer;
+  line-height: -11;
+  display: inline-block;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+.pink-btn:hover {
+  background: #c1096b;
+  transform: scale(1.05);
+  box-shadow: 0px 4px 19px rgba(235, 13, 127, 0.4);
+}
+
+.get-btn {
+  box-shadow: 0px 4px 19px rgba(235, 13, 127, 0.4);
+}
